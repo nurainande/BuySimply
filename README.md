@@ -21,7 +21,11 @@ JWT_SECRET=your_secret_key_here
 *(If you don't create one, it will default to port 3000)*
 
 ### 3. Start the Project
-To build and start the server in production mode:
+```bash
+npm run start
+```
+
+### 4. Build and Start in Production Mode
 ```bash
 npm run build
 npm run start:prod
